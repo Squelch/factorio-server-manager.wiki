@@ -1,5 +1,4 @@
-## Development
-The backend is built as a REST API via the Go web application.
+The backend is built as a REST API running via the Go web application.
 
 It also acts as the webserver to serve the front end react application
 
