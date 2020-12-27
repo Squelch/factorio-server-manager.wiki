@@ -1,4 +1,4 @@
-The backend is built as a REST API running via the Go web application.
+The backend is built as a REST API via the Go web application.
 
 It also acts as the webserver to serve the front end react application
 
@@ -16,19 +16,19 @@ curl --cookie cookie.txt --insecure https://localhost/api/server/status
 
 #### Requirements
 + Go 1.11
-+ NodeJS
++ NodeJS >10.13.0
 
 #### Building Releases
 Creates a release zip for windows and linux: (this will install the dependencies listed in gopkgdeps)
 ```
-git clone https://github.com/mroote/factorio-server-manager.git
+git clone git@github.com:OpenFactorioServerManager/factorio-server-manager.git
 cd factorio-server-manager
 make gen_release
 ```
 
 #### Building a Testing Binary:
 ```
-git clone https://github.com/mroote/factorio-server-manager.git
+git clone git@github.com:OpenFactorioServerManager/factorio-server-manager.git
 cd factorio-server-manager
 make
 ./factorio-server-manager/factorio-server-manager
@@ -58,7 +58,7 @@ In every of those cases, also images and fonts will be copied to the app-folder.
 
 ### Building for Windows
 1. Download the latest release source zip file
-  * [https://github.com/mroote/factorio-server-manager/releases](https://github.com/mroote/factorio-server-manager/releases)
+  * [https://github.com/OpenFactorioServerManager/factorio-server-manager/releases](https://github.com/OpenFactorioServerManager/factorio-server-manager/releases)
 2. Unzip the Factorio Standalone server and move it to a known directory.
 3. Download and install Go 1.11 or newer. https://golang.org/dl/
 4. Download and install NodeJS 64-bit or 32-bit depending on your operating system, most users need 64-bit nowadays.
