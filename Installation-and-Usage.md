@@ -52,9 +52,9 @@ Usage of ./factorio-server-manager:
   -glibc-lib-loc
         Path to the glibc lib folder (default "/opt/glibc-2.18/lib")
   -autostart
-          Autostarts Factorio Server when FSM is starting. Default false [true/false]
-          (If no IP and/or port provided at startup, it will bind the factorio server to all interfaces 
-          and set the server port to the default 34197, always loads latest save)       
+        Autostarts Factorio Server when FSM is starting. Default false [true/false]
+        (If no IP and/or port provided at startup, it will bind the factorio server to all interfaces 
+        and set the server port to the default 34197, always loads latest save)       
 Example:
 
 ./factorio-server-manager --dir /home/user/.factorio --host 10.0.0.1
@@ -62,5 +62,32 @@ Example:
 Custom glibc example:
 
 ./factorio-server-manager --dir /home/user/.factorio --host 10.0.0.1 --glibc-custom true --glibc-loc /opt/glibc-2.18/lib/ld-2.18.so --glibc-lib-loc /opt/glibc-2.18/lib
+```
 
+## conf.json
+All fields for conf.json:
+```
+ - factorio_dir string
+ - saves_dir string
+ - basemod_dir string
+ - mods_dir string
+ - mod_pack_dir string
+ - config_file string
+ - config_directory sring
+ - logfile string
+ - factorio_binary string
+ - rcon_pass string
+ - factorio_credentials_file string
+ - factorio_ip string
+ - server_ip string
+ - server_port string
+ - max_upload_size int64
+ - database_file string
+ - sq_lite_database_file string
+ - cookie_encryption_key string
+ - settings_file string
+ - log_file string
+ - console_cache_size int
+ - secure bool | default: `true`
+    	Set this to `false`, if you are running without ssl/tls.
 ```
