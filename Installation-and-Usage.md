@@ -31,27 +31,27 @@
 Run the UI server and specify the directory of your Factorio server installation and the interface to run the HTTP server on.  Edit the conf.json file with your desired credentials for authentication.
 ```
 Usage of ./factorio-server-manager:
-  -bin string
+  --bin string
     	Location of Factorio Server binary file (default "bin/x64/factorio")
-  -conf string
+  --conf string
     	Specify location of Factorio Server Manager config file. (default "./conf.json")
-  -config string
+  --config string
     	Specify location of Factorio config.ini file (default "config/config.ini")
-  -dir string
+  --dir string
     	Specify location of Factorio directory. (default "./")
-  -host string
+  --host string
     	Specify IP for webserver to listen on. (default "0.0.0.0")
-  -max-upload int
+  --max-upload int
     	Maximum filesize for uploaded files (default 20MB). (default 20971520)
-  -port string
+  --port string
     	Specify a port for the server. (default "8080")
-  -glibc-custom string 
+  --glibc-custom string 
         Specify if custom glibc is used (default false) [true/false]
-  -glibc-loc string
+  --glibc-loc string
         Path to the glibc ld.so file (default "/opt/glibc-2.18/lib/ld-2.18.so")
-  -glibc-lib-loc
+  --glibc-lib-loc
         Path to the glibc lib folder (default "/opt/glibc-2.18/lib")
-  -autostart
+  --autostart
         Autostarts Factorio Server when FSM is starting. Default false [true/false]
         (If no IP and/or port provided at startup, it will bind the factorio server to all interfaces 
         and set the server port to the default 34197, always loads latest save)       
