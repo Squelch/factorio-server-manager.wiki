@@ -93,7 +93,7 @@ All fields for conf.json:
 ```
 
 ## Config (since 0.11)
-Settings can be defined in Environment vriables, in the conf.json or as flags.
+Settings can be defined in Environment variables, in the conf.json or as flags.
 Each variant overrides the previous one, in the order:
 1. Default
 2. Environment
