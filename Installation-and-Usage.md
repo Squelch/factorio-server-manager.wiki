@@ -128,3 +128,6 @@ Each variant overrides the previous one, in the order:
 | `FSM_CONSOLE_LOG_FILE` | `console_log_file` | `console-log-file` | `factorio-server-console.log` | File so save factorio console logs into (relative to factorio root). |
 | `FSM_CHAT_LOG_FILE` | `chat_log_file` | `--chat-log-file` | | Save factorio game chat in a separate file. |
 | `FSM_SECURE` | `secure` | `--secure` | `true` | Enable ssl/tls (on by default) |
+| `FSM_GLIBC_CUSTOM` | `glibc_custom` | `--glibc-custom` | `false` | By default false, if custom glibc is required set this to true and add glibc-loc and glibc-lib-loc parameters. |
+| `FSM_GLIBC_LOCATION` | `glibc_location` | `--glibc-loc` | `/opt/glibc-2.18/lib/ld-2.18.so` | Location glibc ld.so file if needed (ex. /opt/glibc-2.18/lib/ld-2.18.so). |
+| `FSM_GLIBC_LIB` | `glibc_lib_loc` | `--glibc-lib-loc` | `/opt/glibc-2.18/lib` | Location of glibc lib folder (ex. /opt/glibc-2.18/lib). |
