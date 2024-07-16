@@ -35,6 +35,25 @@ Further information concerning [Factorio Server Manager Docker Image](https://gi
 4. The default user is ```admin``` and the password is uniquely generated during the installation. Please see the console output during installation to view and retrieve this password. **Note: This password is shown once only.**
 5. Visit [localhost:8080](localhost:8080) in your web browser.
 
+## Login and Password
+The default user is ```admin```.
+A unique password is generated during the installation of Factorio Server Manager and displayed in the log created during installation. See the platform specific installation instructions above for details.
+The generate password is shown only once, so it is important to make a copy for use during the first login to the UI.
+If the admin password is lost or forgotten, then it is possible to force a new ```admin``` password to be created by deleting the file ```sqlite.db``` from the root of Factorio Server Manager's installation directory. This will then be recreated on the next launch of FSM and the password shown in the log.
+   
+Docker:
+  * ```docker restart ofsm```
+  * ```docker logs ofsm```
+
+Linux:
+  * ```$ ./factorio-server-manager --dir /home/user/.factorio```
+
+Windows
+  * ```> .\factorio-server-manager --dir C:/Users/username/Factorio```
+
+**Caution: This will also delete any existing additional users that have been created.**
+
+
 ## Usage
 Run the UI server and specify the directory of your Factorio server installation and the interface to run the HTTP server on.  Edit the conf.json file with your desired credentials for authentication.
 ```
