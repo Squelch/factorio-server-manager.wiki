@@ -18,7 +18,7 @@
 1. Download the latest release
   * [https://github.com/OpenFactorioServerManager/factorio-server-manager/releases](https://github.com/OpenFactorioServerManager/factorio-server-manager/releases)
 2. Download the Factorio Standalone server and install to a known directory.
-3. Run the server binary file, use the --dir flag to point the management server to your Factorio installation. If you are using the steam installation, point FSM to the steam directory.
+3. Run the server binary file from the installation directory, or using the full path. The ```--dir``` flag is required and points the management server to your Factorio installation. If you are using the Steam installation, point FSM to Steam's "Common" directory.
   * ```./factorio-server-manager --dir /home/user/.factorio ```
   * ```./factorio-server-manager --dir /home/user/.steam/steam/steamapps/common/Factorio ```
 4. Visit [localhost:8080](localhost:8080) in your web browser.
@@ -27,7 +27,7 @@
 1. Download the latest release
   * [https://github.com/OpenFactorioServerManager/factorio-server-manager/releases](https://github.com/OpenFactorioServerManager/factorio-server-manager/releases)
 2. Download the Factorio Standalone server and install to a known directory.
-3. Run the server binary file via cmd or Powershell, use the --dir flag to point the management server to your Factorio installation.
+3. Run the server binary file via cmd or Powershell from within the installation directory, or using the full path. The ```--dir``` flag is required and points the management server to your Factorio installation.
   * ```.\factorio-server-manager --dir C:/Users/username/Factorio```
 4. Visit [localhost:8080](localhost:8080) in your web browser.
 
