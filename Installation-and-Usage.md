@@ -9,6 +9,10 @@
    ```
    docker run --name ofsm -d -p 80:80 -p 34197:34197/udp ofsm/ofsm:latest
    ```
+3. The default user is ```admin``` and the password is uniquely generated during the installation. Please use the following command to view and retrieve this password. **Note: This password is shown once only.**
+```
+docker logs ofsm
+```
 
 ## Installation Linux
 1. Download the latest release
