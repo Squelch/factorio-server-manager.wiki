@@ -14,6 +14,8 @@
    docker logs ofsm
    ```
 
+Further information concerning [Factorio Server Manager Docker Image](https://github.com/OpenFactorioServerManager/factorio-server-manager/tree/develop/docker#factorio-server-manager-docker-image) is suggested reading.
+
 ## Installation Linux
 1. Download the latest release
   * [https://github.com/OpenFactorioServerManager/factorio-server-manager/releases](https://github.com/OpenFactorioServerManager/factorio-server-manager/releases)
