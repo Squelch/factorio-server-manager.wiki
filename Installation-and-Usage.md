@@ -21,7 +21,8 @@
 3. Run the server binary file from the installation directory, or using the full path. The ```--dir``` flag is required and points the management server to your Factorio installation. If you are using the Steam installation, point FSM to Steam's "Common" directory.
   * ```./factorio-server-manager --dir /home/user/.factorio ```
   * ```./factorio-server-manager --dir /home/user/.steam/steam/steamapps/common/Factorio ```
-4. Visit [localhost:8080](localhost:8080) in your web browser.
+4. The default user is ```admin``` and the password is uniquely generated during the installation. Please see the console output during installation to view and retrieve this password. **Note: This password is shown once only.**
+5. Visit [localhost:8080](localhost:8080) in your web browser.
 
 ## Installation Windows
 1. Download the latest release
@@ -29,7 +30,8 @@
 2. Download the Factorio Standalone server and install to a known directory.
 3. Run the server binary file via cmd or Powershell from within the installation directory, or using the full path. The ```--dir``` flag is required and points the management server to your Factorio installation.
   * ```.\factorio-server-manager --dir C:/Users/username/Factorio```
-4. Visit [localhost:8080](localhost:8080) in your web browser.
+4. The default user is ```admin``` and the password is uniquely generated during the installation. Please see the console output during installation to view and retrieve this password. **Note: This password is shown once only.**
+5. Visit [localhost:8080](localhost:8080) in your web browser.
 
 ## Usage
 Run the UI server and specify the directory of your Factorio server installation and the interface to run the HTTP server on.  Edit the conf.json file with your desired credentials for authentication.
